@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	
+	<!-- <parameter name = "username" value = "gaurav"/> -->
+	<parameter name = "password" value = "gauravvvvvvpassword"/>
+	
+  <test thread-count="5" name="Test">
+	  
+	  <groups>
+		 <run>
+			 <include name = "smoke"/>
+		 </run>
+	 </groups>
+    <classes>
+      <class name="testNG_xml_BeforeAfterAllTags.copy.ClsOne">
+		   <methods>
+			   <include name = "Pktwoo"/>
+			   <include name = "Pkthreee"/>
+			   <include name = "Pkone"/>
+		  </methods>
+		 </class>
+	  </classes>
+	  </test>
+	  
+	  <test thread-count="5" name="Test_one">
+		  
+	  <classes>
+      <class name="testNG_xml_BeforeAfterAllTags.copy.ClsTwo">
+		   <methods>
+			   <include name = "Jkone"/>
+			    <include name = "Jktwoo"/>
+			     <include name = "JkThree"/>
+			    
+		  </methods>
+	  </class>	
+	  </classes>
+	  </test>
+	  
+	  <test thread-count="5" name="Test_two">
+		  
+	  <classes>
+      <class name="testNG_xml_BeforeAfterAllTags.copy.ClsThree">
+		  <methods>
+			  <include name = "ThreeFourr"/>
+			    <include name = "Threeonee"/>
+			     <include name = "ThreeThreee"/>
+		  </methods>
+	  </class>	  
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

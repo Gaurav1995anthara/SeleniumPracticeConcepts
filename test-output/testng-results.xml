@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-24T01:37:37 IST" name="Default suite" finished-at="2025-07-24T01:37:38 IST" duration-ms="638">
+    <groups>
+    </groups>
+    <test started-at="2025-07-24T01:37:37 IST" name="Default test" finished-at="2025-07-24T01:37:38 IST" duration-ms="638">
+      <class name="excel.UserTest">
+        <test-method signature="testUserDetails(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:excel.UserTest@54d9d12d]" started-at="2025-07-24T01:37:38 IST" name="testUserDetails" data-provider="userData" finished-at="2025-07-24T01:37:38 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[101.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[gaurav]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[engineer]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[India]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserDetails -->
+        <test-method signature="testUserDetails(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:excel.UserTest@54d9d12d]" started-at="2025-07-24T01:37:38 IST" name="testUserDetails" data-provider="userData" finished-at="2025-07-24T01:37:38 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[102.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[suhas]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[dev]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Sri]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserDetails -->
+        <test-method signature="testUserDetails(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:excel.UserTest@54d9d12d]" started-at="2025-07-24T01:37:38 IST" name="testUserDetails" data-provider="userData" finished-at="2025-07-24T01:37:38 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[103.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Rakesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[PO]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Japan]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserDetails -->
+        <test-method signature="testUserDetails(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:excel.UserTest@54d9d12d]" started-at="2025-07-24T01:37:38 IST" name="testUserDetails" data-provider="userData" finished-at="2025-07-24T01:37:38 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[104.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[subbu]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SA]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Nepal]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserDetails -->
+        <test-method signature="testUserDetails(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:excel.UserTest@54d9d12d]" started-at="2025-07-24T01:37:38 IST" name="testUserDetails" data-provider="userData" finished-at="2025-07-24T01:37:38 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[105.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[ramu]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[dep]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Dubai]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserDetails -->
+        <test-method signature="testUserDetails(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:excel.UserTest@54d9d12d]" started-at="2025-07-24T01:37:38 IST" name="testUserDetails" data-provider="userData" finished-at="2025-07-24T01:37:38 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[106.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[raju]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[oqq]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Afg]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserDetails -->
+      </class> <!-- excel.UserTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

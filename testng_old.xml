@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	
+  <test thread-count="5" name="TestGV">
+	  <parameter name = "url" value="http:\\www.google.com"/>
+	
+	  
+    <classes>
+      <class name="TestNGAll.Test1">
+		  <methods>
+			  <include name = "TestAone"/>
+		 	  <include name = "TestAtwo"/>
+		  	  <include name = "TestAthree"/>
+		  </methods>
+	  </class>
+      <class name="TestNGAll.Test2">
+		  <methods>
+			  <include name = "TestBone"/>
+		 	  <include name = "TestBtwo"/>
+		  	  <include name = "TestBthree"/>
+		  	  <include name = "TestBfour"/>
+		  </methods>
+	  </class>
+	  </classes>
+	  </test>
+	  <test thread-count="5" name="TestVar">
+		 
+	  <classes>
+      <class name="TestNGAll.Test3">
+		   <methods>
+			  <include name = "TestCone"/>
+		 	  <include name = "TestCtwo"/>
+		  	  <include name = "TestCthree"/>
+		  </methods>
+	  </class>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
